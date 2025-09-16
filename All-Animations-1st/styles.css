@@ -1,0 +1,107 @@
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Loading Screen */
+#loading-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+#loading-text {
+  font-size: 2rem;
+  color: #fff;
+}
+
+/* Section setup */
+.section {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Hero GLB */
+.hero {
+  position: relative;
+}
+#glb-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* MP4 video section */
+.hero-video-section {
+  position: relative;
+  height: 100vh;
+  overflow: none;
+}
+.hero-video {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* GLB Scroll Section */
+.glb-scroll-section {
+  position: relative;
+  height: 100vh;
+}
+#glb-scroll-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Text sections */
+.text-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+
+.video-section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.section-video {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+  
+/* Footer */
+.footer {
+  background: #111;
+  font-size: 0.9rem;
+  padding: 10px;
+}
